@@ -24,7 +24,7 @@
   <line x1="330" y1="28" x2="330" y2="170" stroke="#70A5FD" stroke-width="1" stroke-opacity="0.45"/>
 
   <!-- Left: Total Contributions -->
-  <text x="82.5" y="78" text-anchor="middle" class="num-side">336</text>
+  <text x="82.5" y="78" text-anchor="middle" class="num-side">337</text>
   <text x="82.5" y="112" text-anchor="middle" class="label-side">Total Contributions</text>
   <text x="82.5" y="142" text-anchor="middle" class="date">Aug 14, 2025 - Present</text>
 

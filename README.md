@@ -35,7 +35,6 @@ I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://jatinrahinj2006-boop.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahinj-jatin)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jatin_r2906)
-[![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/@jatin-rahinj)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jatinrahinj@gmail.com)
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
@@ -118,7 +117,7 @@ I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web 
 
 <div align="center">
   <img src="https://img.shields.io/badge/Repositories-23%20(16%20public%20%C2%B7%207%20private)-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
-  <img src="https://img.shields.io/badge/Total%20Contributions%20(incl.%20private)-336-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Total Contributions" />
+  <img src="https://img.shields.io/badge/Total%20Contributions%20(incl.%20private)-337-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Total Contributions" />
   <br/><br/>
   <img height="175" src="./assets/github-stats.svg" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
