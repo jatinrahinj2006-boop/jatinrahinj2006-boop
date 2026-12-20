@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none">
+  <defs>
+    <style>
+      .num-side { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70A5FD; }
+      .num-center { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #BF91F3; }
+      .label-side { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70A5FD; }
+      .label-center { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #BF91F3; }
+      .date { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38BDAE; }
+    </style>
+    <linearGradient id="streakRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#70A5FD"/>
+    </linearGradient>
+    <mask id="cut-flame">
+      <rect width="495" height="195" fill="white"/>
+      <ellipse cx="247.5" cy="36" rx="14" ry="15" fill="black"/>
+    </mask>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="494" height="194" rx="6" fill="#1A1B27"/>
+
+  <!-- Dividers -->
+  <line x1="165" y1="28" x2="165" y2="170" stroke="#70A5FD" stroke-width="1" stroke-opacity="0.45"/>
+  <line x1="330" y1="28" x2="330" y2="170" stroke="#70A5FD" stroke-width="1" stroke-opacity="0.45"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="78" text-anchor="middle" class="num-side">336</text>
+  <text x="82.5" y="112" text-anchor="middle" class="label-side">Total Contributions</text>
+  <text x="82.5" y="142" text-anchor="middle" class="date">Aug 14, 2025 - Present</text>
+
+  <!-- Center: Current Streak -->
+  <circle cx="247.5" cy="74" r="40" fill="none" stroke="url(#streakRing)" stroke-width="5" mask="url(#cut-flame)"/>
+  <!-- Flame icon -->
+  <g transform="translate(237.5, 22)">
+    <path d="M10 1.5C10 1.5 14.2 5.4 14.2 9.4C14.2 12.1 12.3 14.2 10 14.2C7.7 14.2 5.8 12.1 5.8 9.4C5.8 7.5 6.9 5.7 7.7 4.7C7.7 4.7 7.5 6.8 8.7 7.4C8.4 5.2 10 1.5 10 1.5Z" fill="#70A5FD"/>
+  </g>
+  <text x="247.5" y="83" text-anchor="middle" class="num-center">4</text>
+  <text x="247.5" y="142" text-anchor="middle" class="label-center">Current Streak</text>
+  <text x="247.5" y="166" text-anchor="middle" class="date">Dec 20, 2026</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="78" text-anchor="middle" class="num-side">4</text>
+  <text x="412.5" y="112" text-anchor="middle" class="label-side">Longest Streak</text>
+  <text x="412.5" y="142" text-anchor="middle" class="date">Current Active</text>
+</svg>

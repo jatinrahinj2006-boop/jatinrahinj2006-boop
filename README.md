@@ -49,7 +49,7 @@ I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web 
       <p>Smart travel assistant for checking air quality and weather — <a href="https://thetripsense.in">live at thetripsense.in</a>.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-        <img src="https://img.shields.io/github/stars/jatinrahinj2006-boop/tripsense?style=flat-square&color=38BDF8" alt="Stars" />
+        <img src="https://img.shields.io/badge/Live-0F172A?style=flat-square&color=38BDF8" alt="Live" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -57,7 +57,7 @@ I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web 
       <p>Research-led UI/UX design, Design DNA extraction, and automated Playwright visual QA skill for AI coding agents.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-        <img src="https://img.shields.io/github/stars/jatinrahinj2006-boop/VantaForge?style=flat-square&color=38BDF8" alt="Stars" />
+        <img src="https://img.shields.io/badge/AI%20Agents-0F172A?style=flat-square" alt="AI Agents" />
       </p>
     </td>
   </tr>
@@ -118,12 +118,12 @@ I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web 
 
 <div align="center">
   <img src="https://img.shields.io/badge/Repositories-23%20(16%20public%20%C2%B7%207%20private)-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
-  <img src="https://img.shields.io/badge/Total%20Contributions%20(incl.%20private)-332-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Total Contributions" />
+  <img src="https://img.shields.io/badge/Total%20Contributions%20(incl.%20private)-336-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Total Contributions" />
   <br/><br/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img height="175" src="./assets/github-stats.svg" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
   <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=jatinrahinj2006-boop&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./assets/github-streak.svg" alt="GitHub Streak" />
 </div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
