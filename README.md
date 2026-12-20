@@ -6,7 +6,7 @@
 <!-- Animated Typing SVG -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Frontend+Developer+%26+Creative+Builder;Shipping+AI-Powered+Web+Tools;Crafting+Clean%2C+Modern+Web+Interfaces;Building+Real-World+SaaS+%26+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Frontend+Developer+%26+Creative+Builder;Shipping+AI+Tools+%26+Agent+Workflows;Building+Chrome+Extensions+%26+Android+Apps;Crafting+Clean%2C+Modern+Web+Interfaces" alt="Typing SVG" />
   </a>
 </div>
 
@@ -17,14 +17,14 @@
 
 ### 💫 About Me
 
-I design and build clean, modern websites and web interfaces — combining strong frontend craft with AI workflows to ship faster and solve real-world problems.
+I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web interfaces, AI-powered tools, Chrome extensions, and local-first apps.
 
-- 🚀 **Currently working on:** Improving **TripSense** and building new AI-powered web tools & SaaS products.
-- 🤝 **Looking to collaborate on:** AI-based tools, automation systems, and real-world productivity/SaaS projects.
+- 🚀 **Currently building:** **TripSense**, **Brivexa**, and **VantaForge** alongside practical browser extensions (**LinkDeck**, **Koma**, **FScreen**).
+- 🤝 **Looking to collaborate on:** AI-based tools, developer workflows, automation systems, and productivity/SaaS products.
 - 🧠 **Looking for help with:** Scalable system architecture, backend optimization, and production AI workflows.
-- 🌱 **Currently learning:** Python, API design, and full-stack AI integration.
-- 💬 **Ask me about:** Modern frontend architecture, rapid prototyping, and turning ideas into shipped products.
-- ⚡ **Fun fact:** I love turning complex workflows into clean, intuitive user experiences.
+- 🌱 **Currently learning:** Python, Kotlin, API design, and multi-agent AI engineering.
+- 💬 **Ask me about:** Modern frontend architecture, Chrome extensions (MV3), rapid prototyping, and turning ideas into shipped products.
+- ⚡ **Fun fact:** I love turning complex workflows into fast, zero-friction tools people actually use.
 
 <br clear="right"/>
 
@@ -32,8 +32,9 @@ I design and build clean, modern websites and web interfaces — combining stron
 
 ### 🌐 Socials
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jatin_r2906)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://jatinrahinj2006-boop.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahinj-jatin)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jatin_r2906)
 [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/@jatin-rahinj)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jatinrahinj@gmail.com)
 
@@ -44,25 +45,45 @@ I design and build clean, modern websites and web interfaces — combining stron
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🌍 TripSense</h4>
-      <p>Smart travel planning and itinerary experience focused on clean UI and practical real-world trip workflows.</p>
+      <h4><a href="https://github.com/jatinrahinj2006-boop/tripsense">🌍 TripSense</a></h4>
+      <p>Smart travel assistant for checking air quality and weather — <a href="https://thetripsense.in">live at thetripsense.in</a>.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js" alt="Next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
+        <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/github/stars/jatinrahinj2006-boop/tripsense?style=flat-square&color=38BDF8" alt="Stars" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚡ AI Web &amp; Automation Tools</h4>
-      <p>Modern SaaS utilities and productivity interfaces powered by APIs, automation pipelines, and clean design systems.</p>
+      <h4><a href="https://github.com/jatinrahinj2006-boop/VantaForge">🎨 VantaForge</a></h4>
+      <p>Research-led UI/UX design, Design DNA extraction, and automated Playwright visual QA skill for AI coding agents.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-        <img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/github/stars/jatinrahinj2006-boop/VantaForge?style=flat-square&color=38BDF8" alt="Stars" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/jatinrahinj2006-boop/brivexa">🎮 Brivexa</a></h4>
+      <p>Local-first, zero-latency universal smartphone controller for Windows and Linux — gamepads, gyro motion &amp; touchpads.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/jatinrahinj2006-boop/TalentX">🧠 TalentX</a></h4>
+      <p>Evidence-grounded, multi-agent resume screening &amp; job matching platform with skill-gap analysis and traceability.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Multi--Agent-0F172A?style=flat-square" alt="Multi-Agent" />
       </p>
     </td>
   </tr>
 </table>
+
+**More Shipped Work:**
+- 🧩 **Chrome Extensions (MV3):** [LinkDeck](https://github.com/jatinrahinj2006-boop/LinkDeck) (tab export/workspaces) · [Koma](https://github.com/jatinrahinj2006-boop/Koma) (manga/manhwa archiver) · [FScreen](https://github.com/jatinrahinj2006-boop/FScreen) (in-tab video fullscreen)
+- 🧊 **3D & Web Apps:** [SkinForge](https://github.com/jatinrahinj2006-boop/SkinForge) ([live demo](https://skin-forge-beryl.vercel.app)) · [AI-Health-Assistant](https://github.com/jatinrahinj2006-boop/AI-Health-Assistant) ([live demo](https://cura-health-app.onrender.com/)) · [QR-Generator](https://github.com/jatinrahinj2006-boop/QR-Generator) ([live demo](https://jatinrahinj2006-boop.github.io/QR-Generator/))
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
@@ -78,9 +99,9 @@ I design and build clean, modern websites and web interfaces — combining stron
   <summary><strong>View all technologies as static badges</strong></summary>
   <br/>
 
-  **Frontend & UI**
+  **Frontend, Mobile & UI**
   <br/>
-  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
   **Backend, Data & AI**
   <br/>
@@ -96,8 +117,11 @@ I design and build clean, modern websites and web interfaces — combining stron
 ### 📊 GitHub Stats & Activity
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.shion.dev/api?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Repositories-23%20(16%20public%20%C2%B7%207%20private)-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Contributions%20(Last%20Year)-332-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Contributions" />
+  <br/><br/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com/?user=jatinrahinj2006-boop&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br/><br/>
