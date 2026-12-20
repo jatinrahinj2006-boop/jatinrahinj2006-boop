@@ -118,14 +118,12 @@ I’m **Jatin Rahinj**, a developer based in **Pune, India** building clean web 
 
 <div align="center">
   <img src="https://img.shields.io/badge/Repositories-23%20(16%20public%20%C2%B7%207%20private)-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
-  <img src="https://img.shields.io/badge/Contributions%20(Last%20Year)-332-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Contributions" />
+  <img src="https://img.shields.io/badge/Total%20Contributions%20(incl.%20private)-332-0F172A?style=for-the-badge&logo=git&logoColor=3FB950" alt="Total Contributions" />
   <br/><br/>
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatinrahinj2006-boop&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com/?user=jatinrahinj2006-boop&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jatinrahinj2006-boop&theme=tokyonight" width="90%" alt="GitHub Activity Graph" />
 </div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
